@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Special Surprise for Sappu 💜</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #d7bde2, #c39bd3);
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            position: relative;
+            max-width: 700px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 55px;
+            margin-bottom: 20px;
+            animation: popIn 1.5s ease-in-out;
+        }
+
+        .gift {
+            font-size: 80px;
+            animation: bounce 2s infinite;
+        }
+
+        .message {
+            font-size: 22px;
+            margin-top: 20px;
+            line-height: 1.5;
+        }
+
+        /* Floating hearts and flowers */
+        .float {
+            position: absolute;
+            font-size: 35px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Surprise, Sappu! 💜</h1>
+
+    <div class="gift">🌸 🧸 💐</div>
+
+    <div class="message">
+        Sending you flowers full of love <br>
+        and a teddy full of warm hugs! <br><br>
+        You are the sweetest sister of Cherrry, <br>
+        and you deserve all the happiness in the world! 💜
+    </div>
+</div>
+
+<!-- Floating hearts and flowers -->
+<div class="float" style="left:10%;">🌸</div>
+<div class="float" style="left:25%; animation-delay:2s;">💖</div>
+<div class="float" style="left:40%; animation-delay:4s;">🌷</div>
+<div class="float" style="left:60%; animation-delay:1s;">🧸</div>
+<div class="float" style="left:75%; animation-delay:3s;">💐</div>
+<div class="float" style="left:90%; animation-delay:5s;">💜</div>
+
+</body>
+</html>

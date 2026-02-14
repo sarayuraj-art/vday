@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine's Day Sappu - Final Page</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #c1b0f7, #e3d8ff);
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 25px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+            width: 70%;
+            position: relative;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .special {
+            font-family: 'Great Vibes', cursive;
+            font-size: 40px;
+            color: #fff;
+            text-shadow: 0 0 10px #fff, 0 0 20px #c1b0f7, 0 0 30px #8a72ff;
+            margin: 20px 0;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Flower decorations */
+        .flower {
+            position: absolute;
+            font-size: 40px;
+        }
+
+        .flower1 { top: 10px; left: 20px; }
+        .flower2 { bottom: 10px; right: 20px; }
+        .flower3 { top: 20px; right: 30px; }
+        .flower4 { bottom: 20px; left: 30px; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #c1b0f7, 0 0 30px #8a72ff; }
+            to { text-shadow: 0 0 20px #fff, 0 0 30px #c1b0f7, 0 0 40px #8a72ff; }
+        }
+    </style>
+
+    <!-- Auto Redirect to Surprise Page -->
+    <script>
+        setTimeout(function() {
+            window.location.href = "surprise.html";
+        }, 6000); // Redirect after 6 seconds
+    </script>
+</head>
+<body>
+
+<div class="card">
+    
+    <div class="flower flower1">🌸</div>
+    <div class="flower flower2">💐</div>
+    <div class="flower flower3">🌷</div>
+    <div class="flower flower4">🌺</div>
+
+    <h1>Forever With You, Sappu 💜</h1>
+
+    <!-- Special message for Sappu -->
+    <div class="special">Sappu Akkawwwww – the best sister of Cherrry</div>
+
+    <p>
+        Sappu, no matter where life takes us,
+        I will always stand beside you.
+        <br><br>
+        Thank you for being my sister,
+        my best friend, and my biggest blessing.
+        <br><br>
+        Our bond is forever and filled with love.
+        <br><br>
+        Happy Valentine’s Day, Sappu 💜
+    </p>
+
+</div>
+
+</body>
+</html>
