@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine's Day Sappu - Page 1</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #d7bde2, #c39bd3); /* lavender theme */
+            color: white;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .container {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: popIn 1.5s ease-in-out;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background: #fff;
+            color: #c39bd3;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #c39bd3;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 35px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+    </style>
+
+    <!-- Auto redirect to Page 2 after 5 seconds -->
+    <script>
+        setTimeout(function() {
+            window.location.href = "untitled-1.html";
+        }, 5000); // 5 seconds delay
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Happy Valentine's Day Sappu! 💜</h1>
+    <p>
+        A special surprise just for you! <br>
+        Click below or wait a few seconds to start the journey. 💖
+    </p>
+    <a href="untitled-1.html">Start Surprise ➜</a>
+</div>
+
+<!-- Floating hearts -->
+<div class="heart" style="left:10%;">💜</div>
+<div class="heart" style="left:30%; animation-delay:2s;">💖</div>
+<div class="heart" style="left:50%; animation-delay:4s;">💜</div>
+<div class="heart" style="left:70%; animation-delay:1s;">💗</div>
+<div class="heart" style="left:90%; animation-delay:3s;">💜</div>
+
+</body>
+</html>
